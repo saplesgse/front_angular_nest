@@ -1,0 +1,15 @@
+import { NgModule } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { Inicio } from './inicio/inicio';
+
+
+
+@NgModule({
+  declarations: [
+    Inicio
+  ],
+  imports: [
+    CommonModule
+  ]
+})
+export class WebModule { }

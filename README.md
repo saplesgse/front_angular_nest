@@ -1,3 +1,33 @@
+# front_angular_nest
+
+Repositorio independiente para la carpeta `front_angular_nest` extraída del workspace.
+
+Contenido:
+
+- Código fuente Angular
+
+Cómo subir a GitHub (resumen):
+
+1. Crear un nuevo repo en GitHub (por ejemplo `front_angular_nest`).
+2. En tu máquina local, añadir el remote y empujar la rama principal:
+
+```bash
+git remote add origin https://github.com/<usuario>/<repo>.git
+git branch -M main
+git push -u origin main
+```
+
+Si usas `gh` (GitHub CLI):
+
+```bash
+gh repo create <usuario>/<repo> --public --source=. --remote=origin
+git push -u origin main
+```
+
+Notas:
+
+- Asegúrate de no subir archivos sensibles (.env) y de configurar `.gitignore`.
+
 # FrontAngularNest
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.8.
